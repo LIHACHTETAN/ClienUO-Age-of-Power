@@ -1,43 +1,56 @@
 <div align="center">
 
-# Ultima Online AoP
+# Ultima Online Age of Power 3.8
 
 **Age of Power · Український сервер**
 
-Клієнт Ultima Online з оновленими анімаціями спорядження та інструментами для гри.
+Неофіційна збірка BetNewBee з оновленими анімаціями спорядження та інструментами для Ultima Online.
 
-### [⬇ Завантажити V3.7 — інсталятор](https://github.com/LIHACHTETAN/ClienUO-Age-of-Power/releases/download/v3.7/Ultima-Online-AoP-V3.7-Setup.exe)
+### [⬇ Завантажити AOP 3.8 — установник](https://github.com/LIHACHTETAN/ClienUO-Age-of-Power/releases/download/v3.8/Ultima-Online-AoP-V3.8-Setup.exe)
 
-[Опис V3.7](https://github.com/LIHACHTETAN/ClienUO-Age-of-Power/releases/tag/v3.7) · [Остання версія](https://github.com/LIHACHTETAN/ClienUO-Age-of-Power/releases/latest) · [Усі релізи](https://github.com/LIHACHTETAN/ClienUO-Age-of-Power/releases) · [Сайт Age of Power](https://aop-online.net/)
+[Опис релізу 3.8](https://github.com/LIHACHTETAN/ClienUO-Age-of-Power/releases/tag/v3.8) · [Відеоогляд](https://youtu.be/tXPH4wbgYjs) · [Окремий лаунчер 3.8.4](https://github.com/LIHACHTETAN/Ultima-Online-AOP-Launcher/releases/tag/v3.8.4) · [Сайт Age of Power](https://aop-online.net/)
 
-Windows 64-bit · Розмір інсталятора — близько 1,08 ГіБ · [SHA-256](https://github.com/LIHACHTETAN/ClienUO-Age-of-Power/releases/download/v3.7/Ultima-Online-AoP-V3.7-Setup.sha256)
+Windows x64 · Установник займає близько 1,09 ГіБ · [SHA-256 установника](https://github.com/LIHACHTETAN/ClienUO-Age-of-Power/releases/download/v3.8/Ultima-Online-AoP-V3.8-Setup.sha256)
 
 </div>
 
 ---
 
-## Що нового у V3.7
+## Що нового у V3.8
 
-- **UO Manager Rev13** з комплектними Full Client, SessionHost і C# IDE.
-- **Три медалі з окремими анімаціями спорядження** — відображаються на персонажі в ігровому вікні.
-- **Червоні індикатори HP, мани та витривалості** на чорному тлі незаповненої частини, з контрастним обрамленням.
-- **Вибір програм під час встановлення:** оригінальний клієнт входить до базового комплекту, додаткові компоненти вибираються прапорцями.
+- **Лаунчер AOP 3.8.4** підтримує десять мов, використовує українську за замовчуванням і згортається в область сповіщень. У налаштуваннях можна вибрати програму, яку відкриватиме кнопка «Грати».
+- **ManagerUO V70.0.2 Rev 11** містить SessionHost і C# IDE. У папці `Manager UO` поруч лежать `ClassicUO.Manager.exe` для керування сеансами та `ClassicUO.exe` для запуску графічного клієнта.
+- **Спільний майстер встановлення** відкривається з лаунчера або з файла установника. Під час оновлення він використовує наявну папку гри й зберігає профілі, налаштування та Autoload.
+- **Ярлики програм** додаються під час встановлення або в лаунчері через «Програми → Ярлики програм».
 
-[Повний опис оновлення →](https://github.com/LIHACHTETAN/ClienUO-Age-of-Power/releases/tag/v3.7)
+## Встановлення й перший запуск
+
+1. Завантажте установник AOP 3.8 і виберіть мінімальний, повний або власний набір компонентів.
+2. Вкажіть папку гри. Під час першого встановлення майстер пропонує `D:\Ultima Online AoP`, а за відсутності диска D — папку в LocalAppData.
+3. Відкрийте лаунчер з ярлика на робочому столі та виберіть клієнт для кнопки «Грати».
+
+Якщо гра вже встановлена, можна завантажити [ZIP лаунчера 3.8.4](https://github.com/LIHACHTETAN/ClienUO-Age-of-Power/releases/download/v3.8/Ultima-Online-AOP-Launcher-v3.8.4-win-x64.zip) окремо. [SHA-256 архіву](https://github.com/LIHACHTETAN/ClienUO-Age-of-Power/releases/download/v3.8/Ultima-Online-AOP-Launcher-v3.8.4-win-x64.zip.sha256)
+
+## Відеоогляди
+
+- [AOP 3.8 — встановлення, лаунчер і перший запуск](https://youtu.be/tXPH4wbgYjs)
+- [Лаунчер AOP — перший запуск і налаштування з 03:04](https://youtu.be/tXPH4wbgYjs?t=184)
+- [ManagerUO Rev 11 — профілі, скрипти та C# IDE](https://youtu.be/2AXLFJcEexY)
 
 ## Програми в комплекті
 
-За замовчуванням встановлюються ігрові ресурси та оригінальний **Client.exe**. Решта програм спочатку не вибрана.
+Базовий комплект містить ігрові ресурси, оригінальний клієнт і лаунчер AOP. Додаткові компоненти можна вибрати у майстрі.
 
 | Програма | Для чого потрібна |
 | --- | --- |
+| **Лаунчер AOP 3.8.4** | Запуск гри й установлених програм, перевірка оновлень та керування ярликами. |
 | **Оригінальний Client.exe** | Класичний клієнт Ultima Online 3.0.6j з ресурсами Age of Power. |
-| **ClassicUO** | Альтернативний графічний клієнт Ultima Online. |
-| **ClassicUO Launcher** | Лаунчер ClassicUO; вибирається окремим пунктом. |
+| **ClassicUO та ClassicUO Launcher** | Альтернативний графічний клієнт Ultima Online і його лаунчер. |
 | **OrionUO та Orion Launcher** | Альтернативний клієнт і лаунчер з макросами та скриптами. |
-| **Injection** | Запуск оригінального клієнта з додатковими інструментами та скриптами. |
-| **Stealth UO** | Виконання скриптів і керування ігровими сесіями. |
-| **UO Manager Rev13** | Керування сесіями, комплектний Full Client, BadNewbie, редактор C# та Enhanced Map. |
+| **Injection та Forms Designer** | Запуск оригінального клієнта з додатковими інструментами та редагування форм для скриптів. |
+| **Stealth UO** | Виконання скриптів і керування ігровими сеансами. |
+| **ManagerUO Rev 11** | Керування профілями й сеансами, графічний клієнт, BadNewbie та вбудований редактор C#. |
+| **Enhanced Map** | Окрема карта для навігації. |
 
 ## Анімації зброї та щита
 
@@ -74,7 +87,8 @@ Windows 64-bit · Розмір інсталятора — близько 1,08 Г
 
 - [Сайт сервера Age of Power](https://aop-online.net/)
 - [Завантажити останню версію клієнта](https://github.com/LIHACHTETAN/ClienUO-Age-of-Power/releases/latest)
-- [UO Manager, BadNewbie та C# Scripts IDE](https://github.com/LIHACHTETAN/ClassicUO-Bad-Newbie-CSharp-Scripts-IDE)
+- [ManagerUO Rev 11, BadNewbie та C# Scripts IDE](https://github.com/LIHACHTETAN/ManagerUO-Bad-Newbie-CSharp-Scripts-IDE/releases/tag/v70.0.2-rev11)
+- [Усі релізи AOP](https://github.com/LIHACHTETAN/ClienUO-Age-of-Power/releases)
 - [Скрипти Stealth для Age of Power](https://github.com/LIHACHTETAN/Scripts-StelthUO-Age-of-Power)
 
 ---
